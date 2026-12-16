@@ -1,0 +1,4 @@
+C:\Users\acer\Desktop\Charity_Connect_Final_Code\Charity_Connect\obj\Debug\net10.0\Charity_Connect.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\acer\Desktop\Charity_Connect_Final_Code\Charity_Connect\obj\Debug\net10.0\Charity_Connect.AssemblyInfoInputs.cache
+C:\Users\acer\Desktop\Charity_Connect_Final_Code\Charity_Connect\obj\Debug\net10.0\Charity_Connect.AssemblyInfo.cs
+C:\Users\acer\Desktop\Charity_Connect_Final_Code\Charity_Connect\obj\Debug\net10.0\Charity_Connect.csproj.CoreCompileInputs.cache
